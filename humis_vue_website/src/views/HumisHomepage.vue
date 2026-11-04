@@ -1,5 +1,6 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
 </script>
 
 <template>
@@ -12,10 +13,6 @@
 
     <section class="middle">
       <nav>
-        <a href="#">Campus directory</a>
-        <a href="#">Department calendar</a>
-        <a href="contact-us.html">Contact us</a>
-
         <a href="#">
           <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
         </a>
@@ -63,7 +60,8 @@
           <hr>
 
           <p>
-            <strong>The History of Women in Mexico &amp; Gender in Mexico:</strong> is a profound narrative of resilience, transformation, and leadership
+            <strong>The History of Women in Mexico &amp; Gender in Mexico:</strong> is a profound narrative of
+            resilience, transformation, and leadership
             that spans from the pre-Columbian era to the modern day. In Mesoamerican civilizations like the Maya
             and Aztecs, women held vital, dual roles as spiritual guardians, healers, and economic contributors,
             even as they navigated strictly defined gender structures. The Spanish conquest in 1519 radically
@@ -79,11 +77,8 @@
         <div style="clear: both;"></div>
       </div>
 
-      <nav class="bottom">
-        <a href="#">Disclaimer</a>
-        <a href="#">Text only</a>
-        <a href="#">Webmaster</a>
-      </nav>
+      <bottom-nav></bottom-nav>
+
     </section>
 
     <footer>
@@ -113,45 +108,6 @@ div.container { /* Container div */
     background-image: url('@/assets/files/uofu_medallion_rt.gif');
     background-repeat: no-repeat;
     background-position: bottom right;
-
-    > nav {
-      text-align: center;
-      font-size: 10px;
-      text-transform: uppercase;
-
-      a {
-        color: var(--black);
-        border-right: 1px solid black;
-        padding-right: 5px;
-        margin-right: 5px;
-        text-decoration: none;
-
-        &:hover {
-          text-decoration: underline;
-        }
-
-        img {
-          vertical-align: middle;
-        }
-
-        &:last-of-type {
-          border-right: none;
-        }
-      }
-
-      &.drop-down-menu {
-        border: 1px solid black;
-        margin-top: 10px;
-
-        select {
-          width: 100%;
-        }
-      }
-
-      &.bottom {
-        text-transform: lowercase;
-      }
-    }
   }
 
   div.green-box {
@@ -225,7 +181,6 @@ div.container { /* Container div */
     /* A breakpoint */
     section.middle {
       > nav { /* nav child */
-        text-align: right; /* Override the mobile property */
 
         &.drop-down-menu {
           display: none;
