@@ -19,22 +19,11 @@ import TopNav from "@/components/TopNav.vue";
     </header>
 
     <section class="middle">
-      <div class="left-side">
-        <nav class="left-nav">
-          <a href="about-us.html" class="active">About us</a>
-          <a href="faculty-&-staff.html">Faculty &amp; staff</a>
-          <a href="Undergradute-Students.html">Undergraduate students</a>
-          <a href="#">Graduate students</a>
-          <a href="Courses-&-Syllabi.html">Courses &amp; syllabi</a>
-          <a href="#">News &amp; announcements</a>
-          <a href="#">Friends &amp; alumni</a>
-          <a href="contact-us.html">Contact us</a>
-        </nav>
+      <left-nav/>
 
-        <div class="login-links">
-          <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
-          <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
-        </div>
+      <div class="login-links">
+        <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
+        <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
       </div>
 
       <section class="inner">
@@ -165,11 +154,6 @@ section.container {
           text-transform: uppercase;
           margin-top: 5px;
           order: -2;
-        }
-
-        &.bottom {
-          text-transform: lowercase;
-          margin-bottom: 5px;
         }
       }
 

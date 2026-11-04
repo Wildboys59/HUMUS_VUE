@@ -33,21 +33,9 @@ import TopNav from "@/components/TopNav.vue";
 
       <div class="green-box">
         <aside class="left-side">
-          <nav class="left-nav">
-            <a href="about-us.html">About us</a>
-            <a href="faculty-&-staff.html">Faculty &amp; staff</a>
-            <a href="Undergradute-Students.html">Undergraduate students</a>
-            <a href="#">Graduate students</a>
-            <a href="Courses-&-Syllabi.html">Courses &amp; syllabi</a>
-            <a href="index.html">News &amp; announcements</a>
-            <a href="#">Friends &amp; alumni</a>
-            <a href="contact-us.html">Contact us</a>
-          </nav>
 
-          <nav class="login-links">
-            <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
-            <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
-          </nav>
+          <left-nav></left-nav>
+
         </aside>
 
         <main>
@@ -193,23 +181,6 @@ div.container { /* Container div */
             display: block;
             float: left;
             width: 33%;
-
-            nav {
-              a {
-                display: block;
-                text-transform: uppercase;
-                font-size: 10px;
-                color: var(--black);
-                border-bottom: 2px solid var(--engDeptGreen);
-                text-decoration: none;
-                padding: 10px 0 10px 10px;
-
-                &:hover {
-                  background-color: var(--engDeptGreen);
-                  color: #fff;
-                }
-              }
-            }
           }
         }
 
