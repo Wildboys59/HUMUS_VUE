@@ -1,6 +1,7 @@
 <script setup>
 
 import BottomNav from "@/components/BottomNav.vue";
+import TopNav from "@/components/TopNav.vue";
 </script>
 
 <template>
@@ -12,11 +13,8 @@ import BottomNav from "@/components/BottomNav.vue";
     </header>
 
     <section class="middle">
-      <nav>
-        <a href="#">
-          <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
-        </a>
-      </nav>
+
+      <top-nav></top-nav>
 
       <nav class="drop-down-menu">
         <label for="major-navigation">

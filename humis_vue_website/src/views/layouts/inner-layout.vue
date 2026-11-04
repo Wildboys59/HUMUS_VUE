@@ -1,5 +1,6 @@
 <script setup>
 
+import TopNav from "@/components/TopNav.vue";
 </script>
 
 <template>
@@ -9,6 +10,10 @@
       <a href="index.html">
         <img src="@/assets/files/historyHeader.gif" alt="HUMIS project"/>
       </a>
+
+      <router-link :to=" { name: 'home' }">
+        <img src="@/assets/files/historyHeader.png" alt="HUMIS project"/>
+      </router-link>
 
       <img src="@/assets/files/histBooks01.jpg" alt="Books on a table"/>
     </header>
@@ -60,6 +65,8 @@
             <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
           </a>
         </nav>
+
+        <top-nav></top-nav>
 
         <main>
           <slot></slot>
