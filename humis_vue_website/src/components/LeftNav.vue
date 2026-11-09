@@ -20,7 +20,8 @@
 
     <a href="#">Friends &amp; alumni</a>
 
-    <a href="contact-us.html">Contact us</a>
+    <router-link :to="{ name: 'contact-us' }">Contact us</router-link>
+
   </nav>
 </template>
 
