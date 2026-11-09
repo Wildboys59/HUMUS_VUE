@@ -1,4 +1,7 @@
 <script setup>
+import {useRouter} from 'vue-router'
+
+const myRouter = useRouter()
 
 </script>
 
@@ -22,6 +25,13 @@
 
     <router-link :to="{ name: 'contact-us' }">Contact us</router-link>
 
+
+    <router-link v-for="(route, index) in myRouter .options.routes"
+                 v-text="route.name"
+                 :to="{ name: route.name}"
+    />
+
+    </router-link>
   </nav>
 </template>
 
