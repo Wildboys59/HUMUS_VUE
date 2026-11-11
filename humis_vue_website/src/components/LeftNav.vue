@@ -7,30 +7,14 @@ const myRouter = useRouter()
 
 <template>
   <nav class="left-nav">
-    <a href="about-us.html">About us</a>
-
-    <router-link :to="{ name: 'about' }">About us</router-link>
-
-    <a href="faculty-&-staff.html">Faculty &amp; staff</a>
-
-    <a href="Undergradute-Students.html">Undergraduate students</a>
-
-    <a href="#">Graduate students</a>
-
-    <a href="Courses-&-Syllabi.html">Courses &amp; syllabi</a>
-
-    <a href="index.html">News &amp; announcements</a>
-
-    <a href="#">Friends &amp; alumni</a>
-
     <router-link :to="{ name: 'contact-us' }">Contact us</router-link>
 
 
-    <router-link v-for="(route, index) in myRouter .options.routes"
+    <router-link v-for="(route, index) in myRouter .options.routes.filter(route => route.meta.hideMe === true)"
                  v-text="route.name"
                  :to="{ name: route.name}"
-    />
-
+    >
+      {{ route.meta.prettyName }}
     </router-link>
   </nav>
 </template>
