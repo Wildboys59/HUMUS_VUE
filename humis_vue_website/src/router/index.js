@@ -31,6 +31,14 @@ const router = createRouter({
             meta: {
                 prettyName: 'Contact Us',
             }
+        },
+        {
+            path: '/FacultyAndStaff',
+            name: 'FacultyAndStaff',
+            component: FacultyAndStaff,
+            meta: {
+                prettyName: 'Faculty And Staff',
+            }
         }
     ],
 })
