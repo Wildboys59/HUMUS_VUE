@@ -55,7 +55,7 @@ import TopNav from "@/components/TopNav.vue";
           </a>
         </nav>
 
-        <top-nav></top-nav>
+        <top-nav/>
 
         <main>
           <slot></slot>
