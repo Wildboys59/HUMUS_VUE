@@ -48,7 +48,7 @@ section.two-column-layout {
     display: flex;
 
     &.left-side {
-      width: 25%;
+      width: 35%;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
