@@ -40,6 +40,11 @@ const router = createRouter({
             /* These are this page's (route's) child routes (or pages) */
             children: [
                 {
+                    path: 'new-faculty',
+                    name: 'new-faculty',
+                    component: NewFaculty,
+                },
+                {
                     path: 'faulty-listing',
                     name: 'faulty-listing',
                     component: FacultyListing,

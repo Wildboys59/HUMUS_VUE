@@ -18,7 +18,7 @@
       </template>
 
       <template #right-side>
-        This could be all the content for Mr. Basso
+        <router-view/>
       </template>
     </twp-column-layout>
 
