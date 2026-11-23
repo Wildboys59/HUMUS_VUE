@@ -1,11 +1,13 @@
 <script setup>
-
+import facultyAndStaffTogether from "@data/faculty-and-staff-together-data.js"
+import FacultyContactCard from "@/views/faculty"
 </script>
 
 <template>
-<h5>Staff Listing</h5>
+  <h5>Staff Listing</h5>
 
-  <p v-for="item in 50">This might be a staff person's info</p>
+  <faculty-contact-card
+    v-for="person in facultyAndStaffTogether.filter(item => item.meta.hideme)
 </template>
 
 <style scoped>

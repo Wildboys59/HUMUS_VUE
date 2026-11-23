@@ -2,8 +2,8 @@
 import FacultyContactCard from "@/views/faculty-and-staff/FacultyContactCard.vue";
 
 const ericH = { /* Javascript Object */
-  fName: 'Eric',
-  lName: 'Hinderaker',
+  First_Name: 'Eric',
+  Last_Name: 'Hinderaker',
   title: 'Department Chair',
   address: '308 Carlson Hall',
   phoneNumber: '581-5685',
@@ -11,8 +11,8 @@ const ericH = { /* Javascript Object */
 }
 
 const aBiesinger = {
-  fName: 'Amanda',
-  lName: 'Biesinger',
+  First_Name: 'Amanda',
+  Last_Name: 'Biesinger',
   title: 'Undergraduate Advisor',
   address: '211 Carlson Hall',
   phoneNumber: '581-6420',
@@ -20,8 +20,8 @@ const aBiesinger = {
 }
 
 const rHorn = {
-  fName: 'Rebecca',
-  lName: 'Horn',
+  First_Name: 'Rebecca',
+  Last_Name: 'Horn',
   title: 'Associate Chair',
   address: '211 Carlson Hall',
   phoneNumber: '581-5294',
@@ -29,8 +29,8 @@ const rHorn = {
 }
 
 const lAdams = {
-  fName: 'Lindsay',
-  lName: 'Adams',
+  First_Name: 'Lindsay',
+  Last_Name: 'Adams',
   title: 'Graduate Director',
   address: '211 Carlson Hall',
   phoneNumber: '581-8592',
