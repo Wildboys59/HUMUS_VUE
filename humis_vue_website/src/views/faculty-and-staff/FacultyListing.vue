@@ -1,17 +1,10 @@
 <script setup>
-
+import PersonTypeList from "@/views/faculty-and-staff/PersonTypeList.vue";
 </script>
 
 <template>
-  <H5>Faculty listing</H5>
 
-  <p>This should be my faculty listing CONTENT file</p>
-
-  <pre>{{ facultyData }}</pre>
-
-  <faculty-contact-card
-      v-for="facultyMember in facultyData"
-      :their-info="facultyMember"/>
+  <person-type-list type="faculty"/>
 
 </template>
 

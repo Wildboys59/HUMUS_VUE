@@ -1,29 +1,30 @@
 <script setup>
 
-
+import InnerLayout from "@/views/layouts/inner-layout.vue";
+import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
+import FacultyHeads from "@/views/faculty-and-staff/FacultyHeads.vue";
+import FacultyNav from "@/views/faculty-and-staff/FacultyNav.vue";
 </script>
 
 <template>
 
   <inner-layout>
 
-    <twp-column-layout>
+    <two-column-layout>
       <template #left-top>
-        <faculty-nav>
-      <template/>
+        <faculty-nav/>
+      </template>
 
       <template #left-bottom>
-
-        <facultyHeads/>
+        <faculty-heads/>
       </template>
 
       <template #right-side>
         <router-view/>
       </template>
-    </twp-column-layout>
+    </two-column-layout>
 
   </inner-layout>
-
 
 </template>
 

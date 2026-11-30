@@ -1,21 +1,17 @@
 <script setup>
 import {useRouter} from 'vue-router'
-
-const myRouter = useRouter()
-
 </script>
 
 <template>
   <nav class="left-nav">
-    <router-link :to="{ name: 'contact-us' }">Contact us</router-link>
-
-
-    <router-link v-for="(route, index) in myRouter .options.routes.filter(route => route.meta.hideMe === true)"
-                 v-text="route.name"
-                 :to="{ name: route.name}"
+    <router-link v-for="(route, index) in useRouter().options.routes
+    .filter(route => route.meta.hideMe !== true)"
+                 :key="index"
+                 :to="{ name: route.name }"
     >
       {{ route.meta.prettyName }}
     </router-link>
+
   </nav>
 </template>
 
@@ -40,10 +36,6 @@ nav.left-nav {
     &.router-link-active {
       font-weight: bold;
       font-size: 12px;
-    }
-
-    &.router-link-exact-active {
-      font-weight: bold;
     }
   }
 }

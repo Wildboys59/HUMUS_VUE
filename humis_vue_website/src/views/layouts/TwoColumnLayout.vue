@@ -45,7 +45,6 @@ section.two-column-layout {
 
   section {
     border: 1px dashed green;
-    display: flex;
 
     &.left-side {
       width: 35%;
@@ -55,9 +54,8 @@ section.two-column-layout {
     }
 
     &.right-side {
-      width: 75%;
+      width: 65%;
     }
   }
 }
-
 </style>

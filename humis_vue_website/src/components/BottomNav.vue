@@ -6,7 +6,7 @@
   <nav class="bottom">
     <a href="#">Disclaimer</a>
     <a href="#">Text only</a>
-    <a href="#">Webmaster</a>
+    <a href="#">Email Wen</a>
   </nav>
 </template>
 

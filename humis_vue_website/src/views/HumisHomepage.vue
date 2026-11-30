@@ -2,31 +2,32 @@
 
 import BottomNav from "@/components/BottomNav.vue";
 import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>
   <div class="container">
 
     <header>
-      <img src="@/assets/files/historyHome.gif" alt="U of U History Department logo"/>
-      <img src="@/assets/files/histHomepic.jpg" alt="Shelf of books"/>
+      <img src="../assets/files/historyHome.gif" alt="U of U History Department logo"/>
+      <img src="../assets/files/histHomepic.jpg" alt="Shelf of books"/>
     </header>
 
     <section class="middle">
 
-      <top-nav></top-nav>
+      <top-nav/>
 
       <nav class="drop-down-menu">
         <label for="major-navigation">
           <select name="major-navigation" id="major-navigation">
-            <option value="about-us.html">About us</option>
-            <option value="faculty-&-staff.html">Faculty &amp; staff</option>
-            <option value="Undergradute-Students.html">Undergraduate students</option>
+            <option value="#">About us</option>
+            <option value="#">Faculty &amp; staff</option>
+            <option value="#">Undergraduate students</option>
             <option value="#">Graduate students</option>
-            <option value="Courses-&-Syllabi.html">Courses &amp; syllabi</option>
+            <option value="#">Courses &amp; syllabi</option>
             <option value="#">News &amp; announcements</option>
             <option value="#">Friends &amp; alumni</option>
-            <option value="contact-us.html">Contact us</option>
+            <option value="#">Contact us</option>
           </select>
         </label>
       </nav>
@@ -34,20 +35,14 @@ import TopNav from "@/components/TopNav.vue";
       <div class="green-box">
         <aside class="left-side">
 
-          <left-nav></left-nav>
+          <left-nav/>
 
         </aside>
 
         <main>
-          <img src="@/assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
+          <img src="../assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
 
-          <h1>NEWS & ANNOUNCEMENTS</h1>
-
-          <hr>
-
-          <p>
-            <strong>The History of Women in Mexico &amp; Gender in Mexico:</strong> is a profound narrative of
-            resilience, transformation, and leadership
+          <p>The history of women in Mexico is a profound narrative of resilience, transformation, and leadership
             that spans from the pre-Columbian era to the modern day. In Mesoamerican civilizations like the Maya
             and Aztecs, women held vital, dual roles as spiritual guardians, healers, and economic contributors,
             even as they navigated strictly defined gender structures. The Spanish conquest in 1519 radically
@@ -55,20 +50,30 @@ import TopNav from "@/components/TopNav.vue";
             restricted women's autonomy. Yet, figures like Sor Juana Inés de la Cruz emerged during this time,
             defying social limitations to become one of the greatest scholars and poets of the Spanish Golden
             Age, laying early intellectual foundations for women’s rights.</p>
-
-          <h3>>>MORE NEWS & ANNOUCEMENTS</h3>
-
+          <p>The 19th and early 20th centuries marked a major turning point as Mexican women actively shaped the
+            nation's political identity. During the Mexican War of Independence, figures like Josefa Ortiz de
+            Domínguez risked their lives to pass critical intelligence to insurgents. Decades later, during the
+            Mexican Revolution (1910–1920), thousands of women known as soldaderas took up arms, served as camp
+            followers, smuggled weapons, and worked as nurses and journalists. Despite their immense
+            contributions to the birth of modern Mexico, women had to fight for decades more to gain formal
+            political recognition, finally securing the right to vote in national elections in 1953.</p>
+          <p>In recent decades, the feminist movement in Mexico has achieved historic milestones while tackling
+            deep-seated systemic challenges. The 21st century has seen a dramatic shift toward political parity,
+            culminating in the historic election of Claudia Sheinbaum in 2024 as Mexico's first female
+            president. Today, Mexican women continue to lead powerful grassroots movements, driving national
+            conversations around gender equality, labor rights, and an end to gender-based violence. Their
+            ongoing advocacy continues to reshape the legal, social, and cultural landscape of the country.</p>
         </main>
 
         <div style="clear: both;"></div>
       </div>
 
-      <bottom-nav></bottom-nav>
+      <bottom-nav/>
 
     </section>
 
     <footer>
-      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
+      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CIT Y | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
     </footer>
 
   </div>
@@ -106,51 +111,20 @@ div.container { /* Container div */
     aside {
       &.left-side {
         display: none;
-      }
 
-      nav {
-        &.login-links {
-          display: flex;
-          flex-direction: column;
-          align-items: flex-start;
-          margin-top: 350px;
-          width: 200px;
+        nav {
+          /* nav styles here */
         }
       }
     }
-  }
 
-  main {
-    background-color: #FFF;
-    padding: 10px;
+    main {
+      background-color: #FFF;
+      padding: 10px;
 
-    img {
-      width: 100%;
-    }
-
-    h1 {
-      font-size: 18px;
-      text-transform: uppercase;
-      color: #505A2F;
-      font-weight: normal;
-      margin: 10px;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    hr {
-      border: 0;
-      border-top: 2px dashed #b42c36;
-    }
-
-    h3 {
-      text-align: right;
-      font-size: 14px;
-      color: #b42c36;
-      font-weight: normal;
-    }
-
-    p {
-      font-family: Arial, Helvetica, sans-serif;
+      img {
+        width: 100%;
+      }
     }
   }
 
@@ -192,5 +166,4 @@ div.container { /* Container div */
     }
   }
 }
-
 </style>

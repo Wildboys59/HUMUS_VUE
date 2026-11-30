@@ -1,29 +1,30 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
 import TopNav from "@/components/TopNav.vue";
+import LeftNav from "@/components/LeftNav.vue";
 </script>
 
 <template>
   <section class="container">
 
     <header>
-      <a href="index.html">
-        <img src="@/assets/files/historyHeader.gif" alt="HUMIS project"/>
-      </a>
-
-      <router-link :to=" { name: 'home' }">
-        <img src="@/assets/files/historyHeader.png" alt="HUMIS project"/>
+      <router-link :to="{ name: 'home' }">
+        <img src="../../assets/files/historyHeader.gif" alt="HUMIS project"/>
       </router-link>
 
-      <img src="@/assets/files/histBooks01.jpg" alt="Books on a table"/>
+      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>
     </header>
 
     <section class="middle">
-      <left-nav/>
+      <div class="left-side">
 
-      <div class="login-links">
-        <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
-        <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
+        <left-nav/>
+
+        <div class="login-links">
+          <img src="../../assets/files/login-cis.gif" alt="Log into CIS"/>
+          <img src="../../assets/files/login-humis.gif" alt="Log into HUMIS"/>
+        </div>
       </div>
 
       <section class="inner">
@@ -34,25 +35,15 @@ import TopNav from "@/components/TopNav.vue";
           <label for="major-navigation">
             <select name="major-navigation" id="major-navigation">
               <option value="about-us.html">About us</option>
-              <option value="faculty-&-staff.html">Faculty &amp; staff</option>
-              <option value="Undergradute-Students.html">Undergraduate students</option>
+              <option value="#">Faculty &amp; staff</option>
+              <option value="#">Undergraduate students</option>
               <option value="#">Graduate students</option>
-              <option value="Courses-&-Syllabi.html">Courses &amp; syllabi</option>
+              <option value="#">Courses &amp; syllabi</option>
               <option value="#">News &amp; announcements</option>
               <option value="#">Friends &amp; alumni</option>
-              <option value="contact-us.html">Contact us</option>
+              <option value="#">Contact us</option>
             </select>
           </label>
-        </nav>
-
-        <nav class="minor top">
-          <a href="#">Campus directory</a>
-          <a href="#">Department calendar</a>
-          <a href="contact-us.html">Contact us</a>
-
-          <a href="#">
-            <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
-          </a>
         </nav>
 
         <top-nav/>
@@ -61,13 +52,13 @@ import TopNav from "@/components/TopNav.vue";
           <slot></slot>
         </main>
 
-        <bottom-nav></bottom-nav>
+        <bottom-nav/>
 
       </section>
     </section>
 
     <footer>
-      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CITY | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
+      380 SOUTH 1400 EAST | 211 C HALL | SALT LAKE CIT Y | UT | 84112 | PHONE 801.581.6121 | FAX 801.585.0580
     </footer>
 
   </section>
@@ -79,6 +70,7 @@ section.container {
   background-color: white;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   max-width: 780px;
 
   header {
@@ -89,7 +81,7 @@ section.container {
   }
 
   section.middle {
-    height: 100% !important;
+    /*height: 100%;*/
     display: flex;
     flex-direction: column;
 
@@ -101,7 +93,7 @@ section.container {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      height: 100%;
+      /*height: 100%;*/
 
       nav.drop-down-menu {
         display: flex;
@@ -120,45 +112,8 @@ section.container {
         }
       }
 
-      nav.minor {
-        display: flex;
-        justify-content: center;
-        font-size: 10px;
-        align-items: center;
-
-        a {
-          color: var(--black);
-          border-right: 1px solid black;
-          padding-right: 5px;
-          margin-right: 5px;
-          text-decoration: none;
-
-          &:hover {
-            text-decoration: underline;
-          }
-
-          img {
-            vertical-align: middle;
-          }
-
-          &:last-of-type {
-            border-right: none;
-          }
-
-          &.active {
-            text-decoration: underline;
-          }
-        }
-
-        &.top {
-          text-transform: uppercase;
-          margin-top: 5px;
-          order: -2;
-        }
-      }
-
       main {
-        padding: 20px;
+        padding: 30px;
       }
     }
   }
@@ -170,7 +125,6 @@ section.container {
     padding: 10px;
     font-size: 10px;
   }
-
 
   /* Tablet and up overrides */
   @media screen and (width >= 600px) {
@@ -185,30 +139,6 @@ section.container {
         background-color: var(--grey-light);
         border-right: 2px solid var(--green-light);
         padding-bottom: 20px;
-
-        nav.left-nav {
-          margin: 20px 20px 0;
-
-          a {
-            display: block;
-            text-transform: uppercase;
-            font-size: 10px;
-            color: var(--black);
-            border-bottom: 2px solid var(--engDeptGreen);
-            text-decoration: none;
-            padding: 10px 0 10px 10px;
-
-            &:hover {
-              background-color: var(--engDeptGreen);
-              color: #fff;
-            }
-
-            &.active {
-              font-weight: bold;
-              font-size: 12px;
-            }
-          }
-        }
 
         div.login-links {
           display: flex;
@@ -230,7 +160,7 @@ section.container {
         }
 
         main {
-          min-height: 700px;
+          min-height: 500px;
         }
       }
     }

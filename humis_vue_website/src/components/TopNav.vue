@@ -5,19 +5,19 @@
 <template>
   <nav>
     <a href="#">Campus directory</a>
-    <a href="#">Department Calendar</a>
-    <a href="Contact-us.html">Contact us</a>
 
-    <router-link :to=" { name: 'contact-us' }">
+    <a href="#">Department calendar</a>
+
+    <router-link :to="{ name: 'contact-us' }">
       Contact Us
     </router-link>
 
     <a href="#">
-      <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
+      <img src="../assets/files/u_small.gif" alt="U of U Logo"/>
     </a>
   </nav>
 </template>
 
 <style scoped>
-
+@import "@/assets/top-and-bottom-navs.css";
 </style>
