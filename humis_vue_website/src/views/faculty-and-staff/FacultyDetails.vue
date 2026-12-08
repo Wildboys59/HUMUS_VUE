@@ -1,7 +1,7 @@
 <script setup>
 import {ref, watch} from "vue";
 import {useRoute} from 'vue-router'
-import newFacultyData from "@/data/new-faculty-data.js";
+import newFacultyData from "@/router/Data/new-faculty-data.js";
 
 const route = useRoute()
 const facultyMember = ref(null)

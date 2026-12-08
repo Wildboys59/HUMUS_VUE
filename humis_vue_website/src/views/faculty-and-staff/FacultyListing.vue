@@ -1,5 +1,5 @@
 <script setup>
-import PersonTypeList from "@/views/faculty-and-staff/PersonTypeList.vue";
+import PersonTypeList from "@/views/faculty-and-staff/PersonTypeListing.vue";
 </script>
 
 <template>

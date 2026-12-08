@@ -8,7 +8,7 @@ const route = useRoute();
 const isOnNewFacultyRoute = computed(() => {
   return route.name === 'new-faculty' || route.name === 'faculty-details';
   // if my current route IS EITHER new-faculty OR faculty-details, THEN return "true"
-  // if my current route is NOT new faculty OR faculty-details, then return "false"
+  // if my current route is NOT new-faculty OR faculty-details, then return "false"
 })
 </script>
 
