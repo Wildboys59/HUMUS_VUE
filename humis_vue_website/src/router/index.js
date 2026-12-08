@@ -1,4 +1,4 @@
-import {createRouter, createWebHistory} from 'vue-router'
+imporimport {createRouter, createWebHistory} from 'vue-router'
 
 import HumisHomepage from "@/views/HumisHomepage.vue";
 import AboutUs from '@/views/AboutUs.vue'
@@ -34,7 +34,7 @@ const router = createRouter({
             name: 'contact-us',
             component: ContactUs,
             meta: {
-                prettyName: 'Contact Us',
+                prettyName: 'Contact Us!',
             }
         },
         {
