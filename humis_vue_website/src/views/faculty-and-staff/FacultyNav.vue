@@ -1,9 +1,10 @@
 <script setup>
 import {computed} from "vue";
 import {useRoute} from 'vue-router';
-import newFacultyData from "@/data/new-faculty-data.js";
+import newFacultyData from "@/Data/new-faculty-data.js";
 
-const route = useRoute();
+
+const route = useRouter();
 
 const isOnNewFacultyRoute = computed(() => {
   return route.name === 'new-faculty' || route.name === 'faculty-details';

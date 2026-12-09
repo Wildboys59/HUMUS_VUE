@@ -4,8 +4,44 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
 
 <template>
   <inner-layout>
-    <p>This is my contact us page, which should display at /contact-us</p>
+    <section class="contact">
 
+      <b>CONTACT INFORMATION | FACULTY DIRECTORY | STAFF DIRECTORY</b>
+
+      <div class="line"></div>
+
+      <h2>Contact Us</h2>
+
+      <div class="person-new">
+        <div class="bigname">U.S. MAIL</div>
+        <div class="information">University of Utah</div>
+        <div class="information">Department of History</div>
+        <div class="backinfo">380 S 1400 E RM 211</div>
+        <div class="backinfo">Salt Lake City, UT 84112-0311</div>
+
+        <div class="person-new">
+          <div class="bigname">CAMPUS MAIL</div>
+          <div class="information">Department of History</div>
+          <div class="information">211 C HALL</div>
+
+          <div class="person-new">
+            <div class="bigname">PHONE</div>
+            <div class="information">(801) 581-6121</div>
+
+            <div class="person-new">
+              <div class="bigname">FAX</div>
+              <div class="information">(801) 585-0580</div>
+
+              <div class="person-new">
+                <div class="bigname">HOURS</div>
+                <div class="information">Monday - Friday</div>
+                <div class="information">8:00 AM - 5:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </inner-layout>
 </template>
 

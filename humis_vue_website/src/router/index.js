@@ -1,7 +1,7 @@
 import {createRouter, createWebHistory} from 'vue-router'
 
 import HumisHomepage from "@/views/HumisHomepage.vue";
-import AboutUs from '@/views/AboutUs.vue'
+import AboutUs from '@/views/AboutUs.vue';
 import ContactUs from "@/views/ContactUs.vue";
 import FacultyAndStaffLandingPage from "@/views/faculty-and-staff/FacultyAndStaffLandingPage.vue";
 import FacultyListing from "@/views/faculty-and-staff/FacultyListing.vue";
