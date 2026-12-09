@@ -1,10 +1,14 @@
 <script setup>
-import PersonTypeList from "@/views/faculty-and-staff/PersonTypeListing.vue";
+import facultyAndStaffTogether from "@/Data/faculty-and-staff-together.js"
+import FacultyContactCard from "@/views/faculty-and-staff/FacultyContactCard.vue";
 </script>
 
 <template>
+  <h5>Staff listing</h5>
 
-  <person-type-list type="staff"/>
+  <faculty-contact-card
+      v-for="person in facultyAndStaffTogether.filter(item => item.type === 'staff')"
+                        :their-info="person"/>
 
 </template>
 

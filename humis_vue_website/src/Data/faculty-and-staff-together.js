@@ -17,7 +17,7 @@ export default [
         "email": "jburle1@sakura.ne.jp",
         "phone_number": "(998) 8307141",
         "address": "854 Warbler Plaza",
-        "type": "faculty",
+        "type": "staff",
     },
     {
         "id": 3,
@@ -27,7 +27,7 @@ export default [
         "email": "pwerndly2@ft.com",
         "phone_number": "(873) 5865891",
         "address": "3 Nancy Trail",
-        "type": "faculty",
+        "type": "staff",
     },
     {
         "id": 4,
@@ -37,7 +37,7 @@ export default [
         "email": "ncavendish3@alexa.com",
         "phone_number": "(660) 6686457",
         "address": "24911 Meadow Ridge Lane",
-        "type": "faculty",
+        "type": "staff",
     },
     {
         "id": 5,
@@ -47,7 +47,7 @@ export default [
         "email": "tkennet4@chicagotribune.com",
         "phone_number": "(429) 1396113",
         "address": "0 Harbort Alley",
-        "type": "faculty",
+        "type": "staff",
     },
     {
         "id": 6,
@@ -57,7 +57,7 @@ export default [
         "email": "gvictoria5@amazonaws.com",
         "phone_number": "(979) 2768758",
         "address": "63071 Quincy Plaza",
-        "type": "faculty",
+        "type": "staff",
     },
     {
         "id": 7,

@@ -1,16 +1,5 @@
 <script setup>
-import {computed} from "vue";
-import {useRoute} from 'vue-router';
-import newFacultyData from "@/Data/new-faculty-data.js";
 
-
-const route = useRouter();
-
-const isOnNewFacultyRoute = computed(() => {
-  return route.name === 'new-faculty' || route.name === 'faculty-details';
-  // if my current route IS EITHER new-faculty OR faculty-details, THEN return "true"
-  // if my current route is NOT new-faculty OR faculty-details, then return "false"
-})
 </script>
 
 <template>
@@ -18,23 +7,13 @@ const isOnNewFacultyRoute = computed(() => {
     <h4>Faculty &amp; Staff</h4>
 
     <div class="links">
+      <a href="#">New faculty</a>
 
-      <router-link :to="{ name: 'new-faculty'}">New faculty</router-link>
+      <a href="#">Faculty listing</a>
+      <router-link to="{name: 'faculty-listing'} ">Faculty listings</router-link>
 
-      <div v-if="isOnNewFacultyRoute" class="indented">
-        <router-link
-            v-for="person in newFacultyData"
-            :to="{ name: 'faculty-details', params: { facultyId: person.id }}"
-            v-text="`${person.first_name} ${person.last_name}`"
-        />
-      </div>
-
-      <router-link :to="{ name: 'faculty-listing'}">Faculty listing</router-link>
-
-      <router-link :to="{ name: 'staff-listing'}">Staff listing</router-link>
-
+      <a href="#">Staff listing</a>
     </div>
-
   </section>
 </template>
 

@@ -10,6 +10,8 @@ import FacultyNav from "@/views/faculty-and-staff/FacultyNav.vue";
 
   <inner-layout>
 
+    <p>Faculty page</p>
+
     <two-column-layout>
       <template #left-top>
         <faculty-nav/>
@@ -20,6 +22,7 @@ import FacultyNav from "@/views/faculty-and-staff/FacultyNav.vue";
       </template>
 
       <template #right-side>
+        This could be all the content for Mr. Basso
         <router-view/>
       </template>
     </two-column-layout>

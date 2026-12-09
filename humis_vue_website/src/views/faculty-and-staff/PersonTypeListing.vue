@@ -1,5 +1,5 @@
 <script setup>
-import facultyAndStaffTogether from "@/Data/faculty-and-staff-together-data.js"
+import facultyAndStaffTogether from "@/Data/faculty-and-staff-together.js"
 import FacultyContactCard from "@/views/faculty-and-staff/FacultyContactCard.vue";
 import {ref} from "vue";
 
