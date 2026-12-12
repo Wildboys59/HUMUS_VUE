@@ -17,8 +17,8 @@ const router = createRouter({
             name: 'home',
             component: HumisHomepage,
             meta: {
-                title: 'Homepage',
-                showInNav: false
+                prettyName: 'Home page',
+                hideMe: true,
             }
         },
         {
@@ -26,17 +26,23 @@ const router = createRouter({
             name: 'about',
             component: AboutUs,
             meta: {
-                title: 'About Us',
-                showInNav: true
+                prettyName: 'About Us',
             }
         },
         {
-            path: '/contact',
-            name: 'contact',
+            path: '/contact-us',
+            name: 'contact-us',
             component: ContactUs,
             meta: {
-                title: 'Contact Us',
-                showInNav: true
+                prettyName: 'Contact Us',
+            }
+        },
+        {
+            path: '/undergrad-students',
+            name: 'undergrad-students',
+            component: UndergradStudentsLandingPage,
+            meta: {
+                prettyName: 'Undergrad Students',
             }
         },
         {
@@ -46,9 +52,9 @@ const router = createRouter({
             redirect: {name: 'new-faculty'},
             children: [
                 {
-                    path: '',
+                    path: 'new-faculty',
                     name: 'new-faculty',
-                    component: NewFaculty
+                    component: NewFaculty,
                 },
                 {
                     path: 'details/:facultyId',
@@ -67,8 +73,7 @@ const router = createRouter({
                 }
             ],
             meta: {
-                title: 'Faculty and Staff',
-                showInNav: true
+                prettyName: 'Faculty and Staff',
             }
         }
     ],

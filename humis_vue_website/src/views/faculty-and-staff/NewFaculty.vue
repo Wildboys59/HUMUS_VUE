@@ -3,13 +3,7 @@
 </script>
 
 <template>
-  <h5>new faculty</h5>
-
-  <p>Learn more about Matt Basso</p>
-
-  <p>Learn more about Belinda Peters</p>
-
-  <p>Learn more about Paul Reeve</p>
+  <p>Default content!</p>
 </template>
 
 <style scoped>
