@@ -7,7 +7,7 @@
     <h4>Faculty &amp; Staff</h4>
 
     <div class="links">
-      <router-link :to="{ name: 'new-listing'} ">New faculty</router-link>
+      <router-link :to="{ name: 'new-faculty'} ">New faculty</router-link>
 
       <router-link :to="{ name: 'faculty-listing'} ">Faculty listing</router-link>
 
