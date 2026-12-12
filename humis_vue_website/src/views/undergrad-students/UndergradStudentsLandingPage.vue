@@ -9,7 +9,7 @@ import UndergradNav from "@/views/undergrad-students/UndergradNav.vue";
 
   <inner-layout>
 
-    <p>Faculty page</p>
+    <div class="page-title">Undergrad Students</div>
 
     <two-column-layout>
       <template #left-top>
@@ -17,7 +17,7 @@ import UndergradNav from "@/views/undergrad-students/UndergradNav.vue";
       </template>
 
       <template #right-side>
-        This will be the content needed here
+
         <router-view/>
       </template>
     </two-column-layout>

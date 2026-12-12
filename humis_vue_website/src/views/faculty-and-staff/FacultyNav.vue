@@ -7,13 +7,14 @@
     <h4>Faculty &amp; Staff</h4>
 
     <div class="links">
-      <a href="#">New faculty</a>
+      <router-link :to="{ name: 'new-listing'} ">New faculty</router-link>
 
-      <a href="#">Faculty listing</a>
-      <router-link to="{name: 'faculty-listing'} ">Faculty listings</router-link>
+      <router-link :to="{ name: 'faculty-listing'} ">Faculty listing</router-link>
 
-      <a href="#">Staff listing</a>
+      <router-link :to="{ name: 'staff-listing'} ">Staff listing</router-link>
+
     </div>
+
   </section>
 </template>
 

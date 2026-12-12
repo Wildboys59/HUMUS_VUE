@@ -4,7 +4,6 @@
 
 <template>
   <section class="undergrad-nav">
-    <h1>UNDERGRAD STUDENTS</h1>
 
     <div class="links">
       <a href="#">Advising</a>

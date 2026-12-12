@@ -40,21 +40,21 @@
 section.two-column-layout {
   display: flex;
   gap: 10px;
-  border: 1px dotted blue;
   min-height: 500px;
 
   section {
-    border: 1px dashed green;
 
     &.left-side {
-      width: 35%;
+      width: 40%;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      border-right: 1px dashed #000000;
     }
 
     &.right-side {
-      width: 65%;
+      width: 60%;
+      gap: 10px;
     }
   }
 }

@@ -10,8 +10,6 @@ import FacultyNav from "@/views/faculty-and-staff/FacultyNav.vue";
 
   <inner-layout>
 
-    <p>Faculty page</p>
-
     <two-column-layout>
       <template #left-top>
         <faculty-nav/>

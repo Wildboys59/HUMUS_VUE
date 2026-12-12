@@ -10,7 +10,7 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
 
       <div class="line"></div>
 
-      <h2>Contact Us</h2>
+      <h3>Contact Us</h3>
 
       <div class="person-new">
         <div class="bigname">U.S. MAIL</div>
