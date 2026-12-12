@@ -1,55 +1,42 @@
 <script setup>
 
-import BottomNav from "@/components/BottomNav.vue";
-import TopNav from "@/components/TopNav.vue";
 import LeftNav from "@/components/LeftNav.vue";
+import TopNav from "@/components/TopNav.vue";
+import BottomNav from "@/components/BottomNav.vue";
+import DropDownMenuNav from "@/components/DropDownMenuNav.vue";
 </script>
 
 <template>
   <section class="container">
 
     <header>
-      <router-link :to="{ name: 'home' }">
-        <img src="../../assets/files/historyHeader.gif" alt="HUMIS project"/>
-      </router-link>
+      <a href="index.html">
+        <router-link :to="{ name: 'home' }">
+          <img src="@/assets/files/historyHeader.gif" alt="HUMIS project"/>
+        </router-link>
+      </a>
 
-      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>
+      <img src="@/assets/files/histBooks01.jpg" alt="Books on a table"/>
     </header>
 
     <section class="middle">
       <div class="left-side">
-
         <left-nav/>
 
         <div class="login-links">
-          <img src="../../assets/files/login-cis.gif" alt="Log into CIS"/>
-          <img src="../../assets/files/login-humis.gif" alt="Log into HUMIS"/>
+          <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
+          <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
         </div>
       </div>
 
       <section class="inner">
 
-        <nav class="drop-down-menu">
-          Navigate:
-
-          <label for="major-navigation">
-            <select name="major-navigation" id="major-navigation">
-              <option value="about-us.html">About us</option>
-              <option value="#">Faculty &amp; staff</option>
-              <option value="#">Undergraduate students</option>
-              <option value="#">Graduate students</option>
-              <option value="#">Courses &amp; syllabi</option>
-              <option value="#">News &amp; announcements</option>
-              <option value="#">Friends &amp; alumni</option>
-              <option value="#">Contact us</option>
-            </select>
-          </label>
-        </nav>
+        <drop-down-menu-nav/>
 
         <top-nav/>
 
         <main>
-          <slot></slot>
+          <slot/>
         </main>
 
         <bottom-nav/>
@@ -62,7 +49,6 @@ import LeftNav from "@/components/LeftNav.vue";
     </footer>
 
   </section>
-
 </template>
 
 <style scoped>
@@ -95,23 +81,6 @@ section.container {
       justify-content: space-between;
       /*height: 100%;*/
 
-      nav.drop-down-menu {
-        display: flex;
-        gap: 20px;
-        justify-content: center;
-        background-color: var(--grey-light);
-        padding: 20px 10px;
-        order: -1;
-
-        label {
-          display: flex;
-
-          select {
-            width: 100%;
-          }
-        }
-      }
-
       main {
         padding: 30px;
       }
@@ -125,6 +94,7 @@ section.container {
     padding: 10px;
     font-size: 10px;
   }
+
 
   /* Tablet and up overrides */
   @media screen and (width >= 600px) {
@@ -153,10 +123,6 @@ section.container {
 
         nav.drop-down-menu {
           display: none;
-        }
-
-        nav {
-          justify-content: flex-end;
         }
 
         main {

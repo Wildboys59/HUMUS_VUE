@@ -1,13 +1,12 @@
 import {createRouter, createWebHistory} from 'vue-router'
-
-import HumisHomepage from "@/views/HumisHomepage.vue";
-import AboutUs from '@/views/AboutUs.vue';
+import HumisHomepage from '../views/HumisHomepage.vue'
+import AboutUs from "@/views/AboutUs.vue";
 import ContactUs from "@/views/ContactUs.vue";
 import FacultyAndStaffLandingPage from "@/views/faculty-and-staff/FacultyAndStaffLandingPage.vue";
-import FacultyListing from "@/views/faculty-and-staff/FacultyListing.vue";
-import StaffListing from "@/views/faculty-and-staff/StaffListing.vue";
 import NewFaculty from "@/views/faculty-and-staff/NewFaculty.vue";
 import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
+import FacultyListing from "@/views/faculty-and-staff/FacultyListing.vue";
+import StaffListing from "@/views/faculty-and-staff/StaffListing.vue";
 import UndergradStudentsLandingPage from "@/views/undergrad-students/UndergradStudentsLandingPage.vue";
 
 const router = createRouter({
@@ -18,8 +17,8 @@ const router = createRouter({
             name: 'home',
             component: HumisHomepage,
             meta: {
-                prettyName: 'Home page',
-                hideMe: true,
+                title: 'Homepage',
+                showInNav: false
             }
         },
         {
@@ -27,36 +26,34 @@ const router = createRouter({
             name: 'about',
             component: AboutUs,
             meta: {
-                prettyName: 'About Us',
+                title: 'About Us',
+                showInNav: true
             }
         },
         {
-            path: '/contact-us',
-            name: 'contact-us',
+            path: '/contact',
+            name: 'contact',
             component: ContactUs,
             meta: {
-                prettyName: 'Contact Us',
+                title: 'Contact Us',
+                showInNav: true
             }
         },
         {
-            path: '/undergrad-students',
-            name: 'undergrad-students',
-            component: UndergradStudentsLandingPage,
-            meta: {
-                prettyName: 'Undergrad Students',
-            }
-        },
-        {
-            path: '/faculty-and-staff',
             name: 'faculty-and-staff',
+            path: '/faculty-and-staff',
             component: FacultyAndStaffLandingPage,
             redirect: {name: 'new-faculty'},
-            /* These are this page's (route's) child routes (or pages) */
             children: [
                 {
-                    path: 'new-faculty',
+                    path: '',
                     name: 'new-faculty',
-                    component: NewFaculty,
+                    component: NewFaculty
+                },
+                {
+                    path: 'details/:facultyId',
+                    name: 'faculty-details',
+                    component: FacultyDetails,
                 },
                 {
                     path: 'faculty-listing',
@@ -67,15 +64,11 @@ const router = createRouter({
                     path: 'staff-listing',
                     name: 'staff-listing',
                     component: StaffListing,
-                },
-                {
-                    path: 'faculty-details/:facultyId',
-                    name: 'faculty-details',
-                    component: FacultyDetails,
                 }
             ],
             meta: {
-                prettyName: 'Faculty and Staff',
+                title: 'Faculty and Staff',
+                showInNav: true
             }
         }
     ],

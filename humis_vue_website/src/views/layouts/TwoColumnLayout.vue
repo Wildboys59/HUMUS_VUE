@@ -3,58 +3,55 @@
 </script>
 
 <template>
-
   <section class="two-column-layout">
 
     <section class="left-side">
+
       <div class="top">
-
         <slot name="left-top">
-          top of left side
+          left top
         </slot>
-
       </div>
 
       <div class="bottom">
-
         <slot name="left-bottom">
-          bottom of left side
+          left bottom
         </slot>
-
       </div>
+
     </section>
 
     <section class="right-side">
-
       <slot name="right-side">
         right side
       </slot>
-
     </section>
 
   </section>
-
 </template>
 
 <style scoped>
 section.two-column-layout {
   display: flex;
-  gap: 10px;
+  gap: 1rem;
   min-height: 500px;
 
   section {
 
     &.left-side {
-      width: 40%;
+      width: 35%;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      border-right: 1px dashed #000000;
     }
 
     &.right-side {
-      width: 60%;
-      gap: 10px;
+      border-left: 1px dotted black;
+      padding-left: 1rem;
+
+      p {
+        font-size: 0.7rem;
+      }
     }
   }
 }

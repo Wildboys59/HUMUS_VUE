@@ -3,7 +3,7 @@
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import FacultyHeads from "@/views/faculty-and-staff/FacultyHeads.vue";
-import FacultyNav from "@/views/faculty-and-staff/FacultyNav.vue";
+import FacultyNav from "@/components/FacultyNav.vue";
 </script>
 
 <template>
