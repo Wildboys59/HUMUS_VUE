@@ -6,11 +6,9 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
   <inner-layout>
     <section class="contact">
 
-      <b>CONTACT INFORMATION | FACULTY DIRECTORY | STAFF DIRECTORY</b>
-
       <div class="line"></div>
 
-      <h3>Contact Us</h3>
+      <h4>CONTACT INFORMATION</h4>
 
       <div class="person-new">
         <div class="bigname">U.S. MAIL</div>
@@ -46,5 +44,11 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
 </template>
 
 <style scoped>
+
+div.bigname {
+  font-weight: 700;
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
 
 </style>

@@ -15,7 +15,6 @@
 
       <div class="bottom">
         <slot name="left-bottom">
-          left bottom
         </slot>
       </div>
 
@@ -33,7 +32,7 @@
 <style scoped>
 section.two-column-layout {
   display: flex;
-  gap: 1rem;
+  gap: 2rem;
   min-height: 500px;
 
   section {

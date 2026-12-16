@@ -5,7 +5,7 @@
 <template>
 
   <div class="container">
-  <h2>MATTHEW BASSO | </h2>
+  <h2>MATTHEW BASSO |</h2>
 
   <p>Matt Basso, jointly appointed
     in History and Gender Studies, comes to the University
