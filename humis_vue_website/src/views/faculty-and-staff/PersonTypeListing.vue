@@ -36,7 +36,7 @@ const name = ref('')
 
 <style>
 @media screen and (width < 700px) {
-  .faculty-contact-card {
+  faculty-contact-card {
     font-size: 1rem !important;
   }
 }

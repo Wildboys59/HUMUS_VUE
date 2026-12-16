@@ -9,9 +9,9 @@
 
   <p>Matt Basso, jointly appointed
     in History and Gender Studies, comes to the University
-    of Utah from the University of Richmond where he was
+    of Utah from the University of Richmond, where he was
     an Assistant Professor of History and American Studies
-    specializing in 20th century political, social, and cultural
+    specializing in 20th-century political, social, and cultural
     history. He received his Ph.D. from the University of
     Minnesota’s Program in American Studies in 2001, his
     MA in history from the University of Montana in 1996,

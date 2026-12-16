@@ -1,5 +1,6 @@
 <script setup>
 
+import NewFacultyData from "@/Data/new-faculty-data.js";
 </script>
 
 <template>
@@ -8,9 +9,7 @@
 
     <div class="links">
 
-      <router-link :to="{ name: 'advising' }">
-        Advising
-      </router-link>
+      <router-link :to="{ name: 'advising'} ">Advising</router-link>
 
       <a href="#">Requirements</a>
 
