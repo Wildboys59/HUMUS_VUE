@@ -3,11 +3,14 @@
 </script>
 
 <template>
+
   <section class="undergrad-nav">
 
     <div class="links">
-      <a href="#">Advising</a>
-      <router-link to="{name: 'faculty-listing'} ">Faculty listings</router-link>
+
+      <router-link :to="{ name: 'advising' }">
+        Advising
+      </router-link>
 
       <a href="#">Requirements</a>
 
@@ -20,7 +23,6 @@
       <a href="#">Student Advisory Committee</a>
 
       <a href="#">Phi Alpha Theta</a>
-
     </div>
   </section>
 </template>
@@ -33,6 +35,7 @@ section.undergrad-nav {
     flex-direction: column;
     font-size: 0.75rem;
     gap: 4px;
+    padding-top: 1rem;
 
     a {
       color: var(--black);

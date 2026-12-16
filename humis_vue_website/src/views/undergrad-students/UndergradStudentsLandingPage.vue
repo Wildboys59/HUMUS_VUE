@@ -2,14 +2,14 @@
 
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
-import UndergradNav from "@/views/undergrad-students/UndergradNav.vue";
+import UndergradNav from "@/components/UndergradNav.vue";
 </script>
 
 <template>
 
   <inner-layout>
 
-    <div class="page-title">Undergrad Students</div>
+    <h1>Undergrad Students</h1>
 
     <two-column-layout>
       <template #left-top>

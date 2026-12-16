@@ -1,7 +1,6 @@
 <script setup>
 import {computed} from 'vue';
 import {useRoute} from 'vue-router';
-import newFacultyData from "@/Data/new-faculty-data.js";
 import NewFacultyData from "@/Data/new-faculty-data.js";
 
 const route = useRoute();
