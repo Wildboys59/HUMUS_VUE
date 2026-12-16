@@ -59,6 +59,4 @@ div.container {
     margin: 0 0px 10px 30px;
   }
 }
-
-
 </style>

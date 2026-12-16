@@ -8,7 +8,7 @@ main {
         text-align: justify;
     }
 
-    h1, h2, h3, h4, h5 {
+    h1, h2, h3, h4, h5, h6 {
         color: var(--burgundy);
         text-transform: uppercase;
         margin-top: 0;
@@ -39,9 +39,10 @@ main {
     }
 
     h6 {
-        font-size: 0.875rem;
-        color: black;
+        font-size: 0.75rem;
         font-family: Arial, Helvetica, sans-serif;
         font-weight: normal;
+        text-align: right;
+        margin-top: -.6rem;
     }
 }

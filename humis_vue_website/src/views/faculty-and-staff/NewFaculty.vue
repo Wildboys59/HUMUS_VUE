@@ -3,6 +3,8 @@
 </script>
 
 <template>
+
+  <div class="container">
   <h2>MATTHEW BASSO | </h2>
 
   <p>Matt Basso, jointly appointed
@@ -14,17 +16,13 @@
     Minnesota’s Program in American Studies in 2001, his
     MA in history from the University of Montana in 1996,
     and taught in various roles at both those universities
-    as well as in the U.S.</p>
-
-  <div class="photo">
-    <img src="@/assets/files/"/>
-    <h5>> > Watch video</h5>
-  </div>
-
-  <p>Army while serving
+    as well as in the U.S.Army while serving
     in Germany during
     the Gulf War. He
     retired as a Captain
+    <div class="photo">
+      <img src="@/assets/files/Matt-Photo-Humis.png"/>
+    </div>
     in 1994. Prior to his
     stint in uniform he
     spent four glorious
@@ -47,8 +45,19 @@
     a Senior Fulbright Scholar beginning work on his next
     project: a comparative transnational exploration of racial and gender formations among Pacific settler societies
     (New Zealand, Australia, Canada, and the U.S.).</p>
+
+    <h6>>> view Matthew Basso’s page</h6>
+
+  </div>
 </template>
 
 <style scoped>
 
+div.photo {
+  img {
+    float: right;
+    margin: 0 0 10px 30px;
+    width: 150px;
+  }
+}
 </style>
