@@ -9,8 +9,6 @@ import UndergradNav from "@/components/UndergradNav.vue";
 
   <inner-layout>
 
-    <h1>Undergrad Students</h1>
-
     <two-column-layout>
       <template #left-top>
         <undergrad-nav/>
