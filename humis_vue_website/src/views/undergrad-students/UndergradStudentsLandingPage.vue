@@ -17,7 +17,6 @@ import UndergradNav from "@/views/undergrad-students/UndergradNav.vue";
       </template>
 
       <template #right-side>
-
         <router-view/>
       </template>
     </two-column-layout>

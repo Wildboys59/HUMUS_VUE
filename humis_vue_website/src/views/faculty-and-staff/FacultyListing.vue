@@ -4,7 +4,6 @@ import PersonTypeList from "@/views/faculty-and-staff/PersonTypeListing.vue";
 
 <template>
 
-  <p>Hello World</p>
   <person-type-list type="faculty"/>
 
 </template>
