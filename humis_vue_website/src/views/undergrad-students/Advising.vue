@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <h5>New faculty</h5>
+  <h4>New faculty</h4>
 
   <p>Learn more about Matt Basso</p>
 

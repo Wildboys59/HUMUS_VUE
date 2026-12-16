@@ -14,8 +14,14 @@
     Minnesota’s Program in American Studies in 2001, his
     MA in history from the University of Montana in 1996,
     and taught in various roles at both those universities
-    as well as in the U.S.
-    Army while serving
+    as well as in the U.S.</p>
+
+  <div class="photo">
+    <img src="@/assets/files/"/>
+    <h5>> > Watch video</h5>
+  </div>
+
+  <p>Army while serving
     in Germany during
     the Gulf War. He
     retired as a Captain
