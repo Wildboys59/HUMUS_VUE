@@ -1,11 +1,14 @@
 <script setup>
+import {useRoute} from "vue-router";
 
-import NewFacultyData from "@/Data/new-faculty-data.js";
+const route = useRoute();
 </script>
 
 <template>
 
   <section class="undergrad-nav">
+
+    <h5 v-if="route.name !== 'page-one-of-undergrad-students-section'">Undergraduate Students</h5>
 
     <div class="links">
 
@@ -28,6 +31,10 @@ import NewFacultyData from "@/Data/new-faculty-data.js";
 
 <style scoped>
 section.undergrad-nav {
+
+  h5 {
+    text-align: left;
+  }
 
   div.links {
     display: flex;
